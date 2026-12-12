@@ -22,8 +22,13 @@ get_header();
                 <div class="flex flex-col gap-4">
                     <div class="flex relative">
                         <div>
-                            <img class="w-full h-full rounded-[4px]" src="<?php echo $post_tumbnail ?>" alt="<?php echo $post_title ?>">
                             <?php
+                            if ($post_tumbnail) {
+                            ?>
+
+                                <img class="w-full h-full rounded-[4px]" src="<?php echo $post_tumbnail ?>" alt="<?php echo $post_title ?>">
+                            <?php
+                            }
                             $terms = get_the_terms($post_id, 'category');
                             if (!empty($terms)) { ?>
                                 <div class="absolute bottom-[15px] right-[20px] z-50 text-white flex gap-2">
