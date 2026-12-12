@@ -355,11 +355,12 @@ if (isset($locations[$menu_name])) {
         <div class="container mx-auto hidden lg:block">
             <div class="max-w-screen-xl mx-auto h-[72px] flex justify-between items-center">
                 <div class="flex gap-[24px] relative">
-                    <div class="w-[150px] h-[40px]"><img class="w-full h-full"
-                            src="<?php echo THEME_DIR; ?>/src/img/dgland_main_logo.png"
-                            alt="">
+                    <div class="w-[150px] h-[40px]">
+                        <a href="<?php echo home_url() ?>"><img class="w-full h-full"
+                                src="<?php echo THEME_DIR; ?>/src/img/dgland_main_logo.png"
+                                alt=""></a>
                     </div>
-                    <form method="get" accept="<?php home_url(); ?>" class="w-[616px] h-[40px] bg-[#f6f5f5] rounded-[22px] relative flex items-center">
+                    <form method="get" action="<?php echo home_url(); ?>" class="w-[616px] h-[40px] bg-[#f6f5f5] rounded-[22px] relative flex items-center">
                         <button
                             type="submit"
                             class="cursor-pointer rounded-full w-[36px] h-[36px] absolute right-2 bg-white flex justify-center items-center">
